@@ -1,0 +1,10 @@
+@host = http://localhost:5185
+
+### List products
+GET {{host}}/api/products
+
+### Products in one category
+GET {{host}}/api/products/category/1
+
+### One category with its products
+GET {{host}}/api/categories/1

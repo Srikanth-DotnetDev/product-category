@@ -1,29 +1,29 @@
-# ? Azure App Service Deployment - Complete Package
+# Azure App Service Deployment - Complete Package
 
-## ?? What Was Created
+## What Was Created
 
 ### Configuration Files
-- ? `.github/workflows/azure-deploy.yml` - CI/CD pipeline
-- ? `Web/appsettings.Production.json` - Production configuration
-- ? `Web/appsettings.Staging.json` - Staging configuration
+- `.github/workflows/azure-deploy.yml` - CI/CD pipeline
+- `Web/appsettings.Production.json` - Production configuration
+- `Web/appsettings.Staging.json` - Staging configuration
 
 ### Infrastructure as Code
-- ? `deployment/azure-resources.bicep` - Azure resources template
-- ? `deployment/deploy.ps1` - Deployment automation script
+- `deployment/azure-resources.bicep` - Azure resources template
+- `deployment/deploy.ps1` - Deployment automation script
 
 ### Documentation
-- ? `deployment/README.md` - Comprehensive deployment guide
-- ? `deployment/QUICKSTART.md` - 5-minute quick start
-- ? `deployment/ARCHITECTURE.md` - Architecture diagrams
-- ? `deployment/TROUBLESHOOTING.md` - Troubleshooting guide
+- `deployment/README.md` - Comprehensive deployment guide
+- `deployment/QUICKSTART.md` - 5-minute quick start
+- `deployment/ARCHITECTURE.md` - Architecture diagrams
+- `deployment/TROUBLESHOOTING.md` - Troubleshooting guide
 
 ### Code Updates
-- ? Added Application Insights to `Web/Program.cs`
-- ? Added Application Insights NuGet package
+- Added Application Insights to `Web/Program.cs`
+- Added Application Insights NuGet package
 
 ---
 
-## ?? AZ-104 & AZ-305 Skills Covered
+## AZ-104 & AZ-305 Skills Covered
 
 ### AZ-104 (Azure Administrator)
 - [x] Deploy and manage Azure App Service
@@ -49,7 +49,7 @@
 
 ---
 
-## ?? Deployment Workflow
+## Deployment Workflow
 
 ```
 1. Developer commits code
@@ -69,7 +69,7 @@
 
 ---
 
-## ?? Architecture Summary
+## Architecture Summary
 
 **Resources Deployed:**
 - App Service Plan (B1)
@@ -95,7 +95,7 @@
 
 ---
 
-## ?? Next Steps
+## Next Steps
 
 ### Immediate (Do Today)
 1. ? Review deployment files created
@@ -120,7 +120,7 @@
 
 ---
 
-## ?? Documentation Index
+## Documentation Index
 
 | Document | Purpose | Use When |
 |----------|---------|----------|
@@ -131,7 +131,7 @@
 
 ---
 
-## ?? Pro Tips
+## Pro Tips
 
 ### Cost Optimization
 - Start with B1 tier ($13/month)
@@ -163,7 +163,7 @@
 
 ---
 
-## ?? Useful Links
+## Useful Links
 
 ### Azure Portal
 - Main Portal: https://portal.azure.com
@@ -185,7 +185,7 @@
 
 ---
 
-## ?? Getting Help
+## Getting Help
 
 ### Self-Service
 1. Check `TROUBLESHOOTING.md`
@@ -204,7 +204,7 @@
 
 ---
 
-## ?? Success Metrics
+## Success Metrics
 
 After deployment, verify:
 - [ ] Application accessible via HTTPS
@@ -218,7 +218,7 @@ After deployment, verify:
 
 ---
 
-## ?? Monitoring Checklist
+## Monitoring Checklist
 
 Daily:
 - [ ] Check Application Insights for errors
@@ -240,7 +240,7 @@ Monthly:
 
 ---
 
-## ?? Continuous Improvement
+## Continuous Improvement
 
 ### Phase 1: Foundation (Week 1-2)
 - [x] Deploy to Azure App Service
@@ -262,24 +262,24 @@ Monthly:
 
 ---
 
-## ?? Certification Alignment
+## Certification Alignment
 
 ### AZ-104 Topics Covered
-- ? Deploy and manage virtual machines (App Service)
-- ? Configure and manage virtual networking (VNET integration available)
-- ? Manage identities and governance (Managed Identity, RBAC)
-- ? Implement and manage storage (Key Vault, SQL)
-- ? Monitor and back up Azure resources (Application Insights, SQL backups)
+- Deploy and manage virtual machines (App Service)
+- Configure and manage virtual networking (VNET integration available)
+- Manage identities and governance (Managed Identity, RBAC)
+- Implement and manage storage (Key Vault, SQL)
+- Monitor and back up Azure resources (Application Insights, SQL backups)
 
 ### AZ-305 Topics Covered
-- ? Design identity, governance, and monitoring solutions
-- ? Design data storage solutions
-- ? Design business continuity solutions
-- ? Design infrastructure solutions
+- Design identity, governance, and monitoring solutions
+- Design data storage solutions
+- Design business continuity solutions
+- Design infrastructure solutions
 
 ---
 
-**?? You're ready to deploy! Follow QUICKSTART.md to get started.**
+**You're ready to deploy! Follow QUICKSTART.md to get started.**
 
 **Questions? Check TROUBLESHOOTING.md or create an issue on GitHub.**
 

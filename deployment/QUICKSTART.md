@@ -1,4 +1,4 @@
-# ?? Quick Start - Azure Deployment
+# Quick Start - Azure Deployment
 
 ## Prerequisites Check
 ```powershell
@@ -83,7 +83,7 @@ git push origin master
 - Check GitHub Actions: https://github.com/Srikanth-DotnetDev/product-category/actions
 - Visit your app: The URL will be shown in deployment output
 
-## ? Success Checklist
+## Success Checklist
 
 - [ ] Azure resources created
 - [ ] GitHub secret configured
@@ -93,7 +93,7 @@ git push origin master
 - [ ] Application Insights receiving data
 - [ ] Key Vault accessible via Managed Identity
 
-## ?? Important URLs
+## Important URLs
 
 After deployment:
 - **App URL**: `https://{your-app-name}.azurewebsites.net`
@@ -102,7 +102,7 @@ After deployment:
 - **Application Insights**: Portal ? Your Resource Group ? Application Insights
 - **GitHub Actions**: https://github.com/Srikanth-DotnetDev/product-category/actions
 
-## ?? Common Issues
+## Common Issues
 
 **Issue**: "The subscription is not registered to use namespace 'Microsoft.Web'"
 ```powershell
@@ -124,7 +124,7 @@ az provider register --namespace Microsoft.KeyVault
 - Verify app name in workflow file
 - Check build logs in GitHub Actions tab
 
-## ?? View Your App
+## View Your App
 
 ```powershell
 # Open in browser
@@ -134,13 +134,13 @@ start "https://$appName.azurewebsites.net"
 az webapp log tail --name $appName --resource-group $resourceGroup
 ```
 
-## ?? Cleanup (Delete Everything)
+## Cleanup (Delete Everything)
 
 ```powershell
 az group delete --name $resourceGroup --yes --no-wait
 ```
 
-## ?? Next Steps
+## Next Steps
 
 1. **Configure Custom Domain** (AZ-104)
    - Portal ? App Service ? Custom domains
