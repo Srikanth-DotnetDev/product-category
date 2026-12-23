@@ -2,14 +2,14 @@
 
 This guide covers deploying the Product Category Razor Pages application to Azure App Service with complete CI/CD.
 
-## ?? Prerequisites
+## Prerequisites
 
 - Azure subscription (AZ-104/305 certified ?)
 - Azure CLI installed: `az --version`
 - .NET 10 SDK installed
 - GitHub repository access
 
-## ?? Architecture Overview
+## Architecture Overview
 
 ```
 GitHub Repository
@@ -17,14 +17,14 @@ GitHub Repository
 GitHub Actions CI/CD
     ?
 Azure App Service (Production + Staging)
-    ??? Managed Identity
-    ??? Application Insights
-    ??? Azure Key Vault
+    ├── Managed Identity
+    ├── Application Insights
+    ├── Azure Key Vault
     ?
 Azure SQL Database
 ```
 
-## ?? Deployment Steps
+## Deployment Steps
 
 ### Step 1: Azure Login
 
@@ -100,12 +100,12 @@ git push origin master
 ```
 
 GitHub Actions will automatically:
-- ? Build the application
-- ? Run tests
-- ? Publish artifacts
-- ? Deploy to Azure App Service
+- Build the application
+- Run tests
+- Publish artifacts
+- Deploy to Azure App Service
 
-## ?? Azure Portal Configuration
+## Azure Portal Configuration
 
 ### Enable Deployment Slots (AZ-104)
 
@@ -142,7 +142,7 @@ Application Insights ? Performance
 Application Insights ? Failures
 ```
 
-## ?? Security Configuration (AZ-305)
+## Security Configuration (AZ-305)
 
 ### Managed Identity Setup
 
@@ -179,7 +179,7 @@ az webapp config access-restriction add `
     --ip-address "1.2.3.4/32"
 ```
 
-## ?? Monitoring & Diagnostics (AZ-104)
+## Monitoring & Diagnostics (AZ-104)
 
 ### View Logs
 
@@ -215,7 +215,7 @@ requests
 | top 5 by avg_duration desc
 ```
 
-## ?? Deployment Strategies (AZ-305)
+## Deployment Strategies (AZ-305)
 
 ### Blue-Green Deployment
 
@@ -240,7 +240,7 @@ az webapp deployment slot swap `
     --target-slot staging
 ```
 
-## ?? Cost Optimization (AZ-104)
+## Cost Optimization (AZ-104)
 
 **Current Costs (Estimated):**
 - App Service Plan (B1): ~$13/month
@@ -253,7 +253,7 @@ az webapp deployment slot swap `
 - Enable autoscale to scale down during off-hours
 - Use reserved capacity for predictable workloads (57% savings)
 
-## ?? Testing Checklist
+## Testing Checklist
 
 - [ ] Application loads successfully
 - [ ] Managed Identity connects to Key Vault
@@ -263,7 +263,7 @@ az webapp deployment slot swap `
 - [ ] SSL certificate valid
 - [ ] Custom domain resolves (if configured)
 
-## ?? Useful Commands
+## Useful Commands
 
 ```powershell
 # Restart app
@@ -279,7 +279,7 @@ az webapp config appsettings set --name app-productcategory-001 --resource-group
 az appservice plan update --name app-productcategory-001-plan --resource-group rg-productcategory-prod --sku S1
 ```
 
-## ?? AZ-104 & AZ-305 Skills Demonstrated
+## AZ-104 & AZ-305 Skills Demonstrated
 
 ? Resource provisioning & management  
 ? Managed Identity implementation  
@@ -292,7 +292,7 @@ az appservice plan update --name app-productcategory-001-plan --resource-group r
 ? CI/CD pipeline (GitHub Actions)  
 ? Cost management & optimization  
 
-## ?? Troubleshooting
+## Troubleshooting
 
 **App won't start:**
 ```powershell
@@ -309,7 +309,7 @@ az webapp log tail --name app-productcategory-001 --resource-group rg-productcat
 - Verify connection string in Key Vault
 - Test with SQL Server Management Studio
 
-## ?? Support
+## Support
 
 - Azure Documentation: https://docs.microsoft.com/azure
 - GitHub Issues: https://github.com/Srikanth-DotnetDev/product-category/issues

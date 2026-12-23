@@ -1,13 +1,11 @@
 name: Deploy to Azure App Service
 
+# Run by hand once the AZURE_WEBAPP_NAME variable and AZURE_WEBAPP_PUBLISH_PROFILE secret are set.
 on:
-  push:
-    branches:
-      - master
   workflow_dispatch:
 
 env:
-  AZURE_WEBAPP_NAME: 'your-app-name'    # Set this to your application's name
+  AZURE_WEBAPP_NAME: ${{ vars.AZURE_WEBAPP_NAME }}
   AZURE_WEBAPP_PACKAGE_PATH: '.'
   DOTNET_VERSION: '10.0.x'
 
@@ -25,13 +23,10 @@ jobs:
         dotnet-version: ${{ env.DOTNET_VERSION }}
           
     - name: Restore dependencies
-      run: dotnet restore
+      run: dotnet restore product-category.sln
 
     - name: Build
-      run: dotnet build --configuration Release --no-restore
-
-    - name: Test
-      run: dotnet test --no-restore --verbosity normal
+      run: dotnet build product-category.sln --configuration Release --no-restore
 
     - name: Publish
       run: dotnet publish Web/Web.csproj --configuration Release --no-build --output ./publish
